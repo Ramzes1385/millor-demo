@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/logo-BrAoguv8.webp`;export{e as t};

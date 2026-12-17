@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/coffee-uqm7ugmz.webp`;export{e as t};
