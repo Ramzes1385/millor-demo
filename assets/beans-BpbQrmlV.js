@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/cup-Bk_6MC-B.webp`,t=`/millor-demo/assets/beans-CcgnUGS-.webp`;export{e as n,t};

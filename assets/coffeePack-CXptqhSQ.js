@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/coffeePack-D2NdrS_R.png`;export{e as t};

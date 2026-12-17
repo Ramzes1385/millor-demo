@@ -1,0 +1,1 @@
+var e={Home:`home`,Catalog:`catalog`,Product:`product`,Cart:`cart`,Account:`account`,Blog:`blog`,Contacts:`contacts`,Ui:`ui`};export{e as t};
