@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/pack-apOxMdiY.webp`;export{e as t};
