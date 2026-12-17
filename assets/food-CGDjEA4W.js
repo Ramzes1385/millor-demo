@@ -1,0 +1,1 @@
+var e=`/millor-demo/assets/coffee-uqm7ugmz.webp`,t=`/millor-demo/assets/tea-DOgoqmzf.webp`,n=`/millor-demo/assets/vending-DxaClX8P.webp`,r=`/millor-demo/assets/food-BjI4lF19.webp`;export{e as i,n,t as r,r as t};

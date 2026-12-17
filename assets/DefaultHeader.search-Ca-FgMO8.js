@@ -1,1 +1,0 @@
-import{t as e}from"./product.list-CUU5SDrm.js";import{t}from"./category.list-C3ysB5d0.js";var n=e.map(e=>{let n=t.find(t=>t.id===e.category),r=e.name.toLowerCase().replaceAll(`ё`,`е`);return{slug:e.slug,name:e.name,keyword:r,category:n?.title}});export{n as suggestions};
